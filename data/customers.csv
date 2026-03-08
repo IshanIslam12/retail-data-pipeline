@@ -1,0 +1,201 @@
+customer_id,customer_name,segment,region
+CUST0001,Customer 1,Home Office,East
+CUST0002,Customer 2,Consumer,Central
+CUST0003,Customer 3,Consumer,West
+CUST0004,Customer 4,Consumer,East
+CUST0005,Customer 5,Home Office,East
+CUST0006,Customer 6,Home Office,South
+CUST0007,Customer 7,Consumer,East
+CUST0008,Customer 8,Consumer,West
+CUST0009,Customer 9,Consumer,East
+CUST0010,Customer 10,Home Office,West
+CUST0011,Customer 11,Home Office,South
+CUST0012,Customer 12,Consumer,South
+CUST0013,Customer 13,Home Office,Central
+CUST0014,Customer 14,Consumer,West
+CUST0015,Customer 15,Home Office,South
+CUST0016,Customer 16,Corporate,Central
+CUST0017,Customer 17,Consumer,West
+CUST0018,Customer 18,Corporate,East
+CUST0019,Customer 19,Consumer,South
+CUST0020,Customer 20,Consumer,Central
+CUST0021,Customer 21,Corporate,Central
+CUST0022,Customer 22,Consumer,South
+CUST0023,Customer 23,Home Office,East
+CUST0024,Customer 24,Corporate,East
+CUST0025,Customer 25,Home Office,Central
+CUST0026,Customer 26,Home Office,Central
+CUST0027,Customer 27,Home Office,West
+CUST0028,Customer 28,Home Office,East
+CUST0029,Customer 29,Consumer,West
+CUST0030,Customer 30,Corporate,East
+CUST0031,Customer 31,Consumer,East
+CUST0032,Customer 32,Corporate,Central
+CUST0033,Customer 33,Corporate,Central
+CUST0034,Customer 34,Consumer,Central
+CUST0035,Customer 35,Corporate,West
+CUST0036,Customer 36,Home Office,Central
+CUST0037,Customer 37,Home Office,East
+CUST0038,Customer 38,Home Office,West
+CUST0039,Customer 39,Home Office,West
+CUST0040,Customer 40,Consumer,South
+CUST0041,Customer 41,Corporate,Central
+CUST0042,Customer 42,Home Office,West
+CUST0043,Customer 43,Home Office,Central
+CUST0044,Customer 44,Consumer,West
+CUST0045,Customer 45,Consumer,Central
+CUST0046,Customer 46,Corporate,Central
+CUST0047,Customer 47,Consumer,West
+CUST0048,Customer 48,Home Office,Central
+CUST0049,Customer 49,Consumer,South
+CUST0050,Customer 50,Corporate,South
+CUST0051,Customer 51,Consumer,Central
+CUST0052,Customer 52,Consumer,West
+CUST0053,Customer 53,Home Office,Central
+CUST0054,Customer 54,Home Office,South
+CUST0055,Customer 55,Home Office,South
+CUST0056,Customer 56,Corporate,West
+CUST0057,Customer 57,Consumer,South
+CUST0058,Customer 58,Consumer,East
+CUST0059,Customer 59,Consumer,West
+CUST0060,Customer 60,Home Office,West
+CUST0061,Customer 61,Home Office,South
+CUST0062,Customer 62,Home Office,East
+CUST0063,Customer 63,Corporate,South
+CUST0064,Customer 64,Home Office,South
+CUST0065,Customer 65,Home Office,Central
+CUST0066,Customer 66,Home Office,East
+CUST0067,Customer 67,Home Office,East
+CUST0068,Customer 68,Home Office,Central
+CUST0069,Customer 69,Home Office,Central
+CUST0070,Customer 70,Consumer,Central
+CUST0071,Customer 71,Corporate,West
+CUST0072,Customer 72,Corporate,East
+CUST0073,Customer 73,Home Office,Central
+CUST0074,Customer 74,Home Office,West
+CUST0075,Customer 75,Home Office,East
+CUST0076,Customer 76,Home Office,Central
+CUST0077,Customer 77,Home Office,West
+CUST0078,Customer 78,Consumer,Central
+CUST0079,Customer 79,Consumer,East
+CUST0080,Customer 80,Home Office,Central
+CUST0081,Customer 81,Corporate,East
+CUST0082,Customer 82,Consumer,Central
+CUST0083,Customer 83,Corporate,West
+CUST0084,Customer 84,Consumer,West
+CUST0085,Customer 85,Home Office,East
+CUST0086,Customer 86,Consumer,South
+CUST0087,Customer 87,Consumer,West
+CUST0088,Customer 88,Consumer,South
+CUST0089,Customer 89,Home Office,West
+CUST0090,Customer 90,Corporate,South
+CUST0091,Customer 91,Consumer,West
+CUST0092,Customer 92,Home Office,Central
+CUST0093,Customer 93,Corporate,Central
+CUST0094,Customer 94,Corporate,South
+CUST0095,Customer 95,Consumer,West
+CUST0096,Customer 96,Consumer,East
+CUST0097,Customer 97,Corporate,East
+CUST0098,Customer 98,Home Office,West
+CUST0099,Customer 99,Home Office,West
+CUST0100,Customer 100,Consumer,East
+CUST0101,Customer 101,Home Office,East
+CUST0102,Customer 102,Consumer,East
+CUST0103,Customer 103,Consumer,Central
+CUST0104,Customer 104,Consumer,West
+CUST0105,Customer 105,Corporate,South
+CUST0106,Customer 106,Consumer,West
+CUST0107,Customer 107,Home Office,South
+CUST0108,Customer 108,Consumer,South
+CUST0109,Customer 109,Corporate,West
+CUST0110,Customer 110,Consumer,East
+CUST0111,Customer 111,Home Office,South
+CUST0112,Customer 112,Corporate,South
+CUST0113,Customer 113,Corporate,South
+CUST0114,Customer 114,Home Office,East
+CUST0115,Customer 115,Home Office,East
+CUST0116,Customer 116,Consumer,South
+CUST0117,Customer 117,Home Office,Central
+CUST0118,Customer 118,Consumer,West
+CUST0119,Customer 119,Consumer,West
+CUST0120,Customer 120,Home Office,South
+CUST0121,Customer 121,Consumer,South
+CUST0122,Customer 122,Consumer,Central
+CUST0123,Customer 123,Corporate,West
+CUST0124,Customer 124,Consumer,South
+CUST0125,Customer 125,Home Office,East
+CUST0126,Customer 126,Consumer,East
+CUST0127,Customer 127,Consumer,West
+CUST0128,Customer 128,Consumer,South
+CUST0129,Customer 129,Corporate,South
+CUST0130,Customer 130,Consumer,South
+CUST0131,Customer 131,Consumer,West
+CUST0132,Customer 132,Corporate,East
+CUST0133,Customer 133,Corporate,Central
+CUST0134,Customer 134,Corporate,Central
+CUST0135,Customer 135,Corporate,South
+CUST0136,Customer 136,Consumer,West
+CUST0137,Customer 137,Corporate,West
+CUST0138,Customer 138,Consumer,East
+CUST0139,Customer 139,Home Office,Central
+CUST0140,Customer 140,Consumer,East
+CUST0141,Customer 141,Home Office,South
+CUST0142,Customer 142,Home Office,West
+CUST0143,Customer 143,Consumer,East
+CUST0144,Customer 144,Consumer,East
+CUST0145,Customer 145,Home Office,East
+CUST0146,Customer 146,Home Office,West
+CUST0147,Customer 147,Corporate,East
+CUST0148,Customer 148,Home Office,West
+CUST0149,Customer 149,Home Office,East
+CUST0150,Customer 150,Home Office,East
+CUST0151,Customer 151,Corporate,Central
+CUST0152,Customer 152,Corporate,West
+CUST0153,Customer 153,Home Office,Central
+CUST0154,Customer 154,Consumer,Central
+CUST0155,Customer 155,Corporate,West
+CUST0156,Customer 156,Home Office,Central
+CUST0157,Customer 157,Corporate,Central
+CUST0158,Customer 158,Consumer,East
+CUST0159,Customer 159,Corporate,East
+CUST0160,Customer 160,Consumer,West
+CUST0161,Customer 161,Home Office,Central
+CUST0162,Customer 162,Consumer,Central
+CUST0163,Customer 163,Consumer,West
+CUST0164,Customer 164,Corporate,Central
+CUST0165,Customer 165,Consumer,South
+CUST0166,Customer 166,Home Office,Central
+CUST0167,Customer 167,Home Office,East
+CUST0168,Customer 168,Home Office,Central
+CUST0169,Customer 169,Home Office,East
+CUST0170,Customer 170,Consumer,Central
+CUST0171,Customer 171,Consumer,East
+CUST0172,Customer 172,Home Office,West
+CUST0173,Customer 173,Corporate,Central
+CUST0174,Customer 174,Home Office,West
+CUST0175,Customer 175,Home Office,Central
+CUST0176,Customer 176,Consumer,Central
+CUST0177,Customer 177,Home Office,South
+CUST0178,Customer 178,Corporate,East
+CUST0179,Customer 179,Consumer,South
+CUST0180,Customer 180,Corporate,East
+CUST0181,Customer 181,Consumer,Central
+CUST0182,Customer 182,Consumer,Central
+CUST0183,Customer 183,Consumer,South
+CUST0184,Customer 184,Home Office,South
+CUST0185,Customer 185,Home Office,East
+CUST0186,Customer 186,Consumer,East
+CUST0187,Customer 187,Home Office,West
+CUST0188,Customer 188,Home Office,East
+CUST0189,Customer 189,Corporate,West
+CUST0190,Customer 190,Corporate,West
+CUST0191,Customer 191,Consumer,Central
+CUST0192,Customer 192,Corporate,East
+CUST0193,Customer 193,Corporate,West
+CUST0194,Customer 194,Home Office,West
+CUST0195,Customer 195,Home Office,East
+CUST0196,Customer 196,Corporate,South
+CUST0197,Customer 197,Home Office,West
+CUST0198,Customer 198,Consumer,West
+CUST0199,Customer 199,Consumer,South
+CUST0200,Customer 200,Consumer,West

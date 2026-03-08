@@ -1,0 +1,91 @@
+product_id,product_name,category,sub_category
+PROD0001,Chairs Product 1,Furniture,Chairs
+PROD0002,Chairs Product 2,Furniture,Chairs
+PROD0003,Chairs Product 3,Furniture,Chairs
+PROD0004,Chairs Product 4,Furniture,Chairs
+PROD0005,Chairs Product 5,Furniture,Chairs
+PROD0006,Chairs Product 6,Furniture,Chairs
+PROD0007,Chairs Product 7,Furniture,Chairs
+PROD0008,Chairs Product 8,Furniture,Chairs
+PROD0009,Chairs Product 9,Furniture,Chairs
+PROD0010,Chairs Product 10,Furniture,Chairs
+PROD0011,Tables Product 1,Furniture,Tables
+PROD0012,Tables Product 2,Furniture,Tables
+PROD0013,Tables Product 3,Furniture,Tables
+PROD0014,Tables Product 4,Furniture,Tables
+PROD0015,Tables Product 5,Furniture,Tables
+PROD0016,Tables Product 6,Furniture,Tables
+PROD0017,Tables Product 7,Furniture,Tables
+PROD0018,Tables Product 8,Furniture,Tables
+PROD0019,Tables Product 9,Furniture,Tables
+PROD0020,Tables Product 10,Furniture,Tables
+PROD0021,Bookcases Product 1,Furniture,Bookcases
+PROD0022,Bookcases Product 2,Furniture,Bookcases
+PROD0023,Bookcases Product 3,Furniture,Bookcases
+PROD0024,Bookcases Product 4,Furniture,Bookcases
+PROD0025,Bookcases Product 5,Furniture,Bookcases
+PROD0026,Bookcases Product 6,Furniture,Bookcases
+PROD0027,Bookcases Product 7,Furniture,Bookcases
+PROD0028,Bookcases Product 8,Furniture,Bookcases
+PROD0029,Bookcases Product 9,Furniture,Bookcases
+PROD0030,Bookcases Product 10,Furniture,Bookcases
+PROD0031,Phones Product 1,Technology,Phones
+PROD0032,Phones Product 2,Technology,Phones
+PROD0033,Phones Product 3,Technology,Phones
+PROD0034,Phones Product 4,Technology,Phones
+PROD0035,Phones Product 5,Technology,Phones
+PROD0036,Phones Product 6,Technology,Phones
+PROD0037,Phones Product 7,Technology,Phones
+PROD0038,Phones Product 8,Technology,Phones
+PROD0039,Phones Product 9,Technology,Phones
+PROD0040,Phones Product 10,Technology,Phones
+PROD0041,Accessories Product 1,Technology,Accessories
+PROD0042,Accessories Product 2,Technology,Accessories
+PROD0043,Accessories Product 3,Technology,Accessories
+PROD0044,Accessories Product 4,Technology,Accessories
+PROD0045,Accessories Product 5,Technology,Accessories
+PROD0046,Accessories Product 6,Technology,Accessories
+PROD0047,Accessories Product 7,Technology,Accessories
+PROD0048,Accessories Product 8,Technology,Accessories
+PROD0049,Accessories Product 9,Technology,Accessories
+PROD0050,Accessories Product 10,Technology,Accessories
+PROD0051,Copiers Product 1,Technology,Copiers
+PROD0052,Copiers Product 2,Technology,Copiers
+PROD0053,Copiers Product 3,Technology,Copiers
+PROD0054,Copiers Product 4,Technology,Copiers
+PROD0055,Copiers Product 5,Technology,Copiers
+PROD0056,Copiers Product 6,Technology,Copiers
+PROD0057,Copiers Product 7,Technology,Copiers
+PROD0058,Copiers Product 8,Technology,Copiers
+PROD0059,Copiers Product 9,Technology,Copiers
+PROD0060,Copiers Product 10,Technology,Copiers
+PROD0061,Binders Product 1,Office Supplies,Binders
+PROD0062,Binders Product 2,Office Supplies,Binders
+PROD0063,Binders Product 3,Office Supplies,Binders
+PROD0064,Binders Product 4,Office Supplies,Binders
+PROD0065,Binders Product 5,Office Supplies,Binders
+PROD0066,Binders Product 6,Office Supplies,Binders
+PROD0067,Binders Product 7,Office Supplies,Binders
+PROD0068,Binders Product 8,Office Supplies,Binders
+PROD0069,Binders Product 9,Office Supplies,Binders
+PROD0070,Binders Product 10,Office Supplies,Binders
+PROD0071,Paper Product 1,Office Supplies,Paper
+PROD0072,Paper Product 2,Office Supplies,Paper
+PROD0073,Paper Product 3,Office Supplies,Paper
+PROD0074,Paper Product 4,Office Supplies,Paper
+PROD0075,Paper Product 5,Office Supplies,Paper
+PROD0076,Paper Product 6,Office Supplies,Paper
+PROD0077,Paper Product 7,Office Supplies,Paper
+PROD0078,Paper Product 8,Office Supplies,Paper
+PROD0079,Paper Product 9,Office Supplies,Paper
+PROD0080,Paper Product 10,Office Supplies,Paper
+PROD0081,Storage Product 1,Office Supplies,Storage
+PROD0082,Storage Product 2,Office Supplies,Storage
+PROD0083,Storage Product 3,Office Supplies,Storage
+PROD0084,Storage Product 4,Office Supplies,Storage
+PROD0085,Storage Product 5,Office Supplies,Storage
+PROD0086,Storage Product 6,Office Supplies,Storage
+PROD0087,Storage Product 7,Office Supplies,Storage
+PROD0088,Storage Product 8,Office Supplies,Storage
+PROD0089,Storage Product 9,Office Supplies,Storage
+PROD0090,Storage Product 10,Office Supplies,Storage
