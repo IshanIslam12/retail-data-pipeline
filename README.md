@@ -27,27 +27,17 @@ business analysis.
 
 ## Project Architecture
 
-CSV Files\
-↓\
-Python ETL Pipeline\
-↓\
-PostgreSQL Raw Tables\
-↓\
-SQL Data Validation\
-↓\
-SQL Transformations\
-↓\
+CSV Files
+↓
+Python ETL Pipeline
+↓
+PostgreSQL Raw Tables
+↓
+SQL Data Validation
+↓
+SQL Transformations
+↓
 Analytics Queries
-
-------------------------------------------------------------------------
-
-## Project Structure
-
-retail-data-pipeline │ ├── data │ ├── customers.csv │ ├── products.csv │
-└── orders.csv │ ├── python │ ├── load_data.py │ └──
-db_config_example.py │ ├── sql │ ├── validation_checks.sql │ ├──
-transformations.sql │ └── analytics_queries.sql │ ├── README.md └──
-.gitignore
 
 ------------------------------------------------------------------------
 
@@ -70,9 +60,6 @@ Raw tables created: - raw_customers - raw_products - raw_orders
 SQL validation checks ensure data quality by identifying: - Duplicate
 records - Missing values - Invalid quantities - Data consistency issues
 
-Example query:
-
-SELECT \* FROM raw_orders WHERE quantity \<= 0;
 
 ### 4. Data Transformation
 
@@ -87,11 +74,6 @@ SQL queries generate business insights such as: - Monthly revenue
 trends - Top-selling products - Regional sales performance - Customer
 lifetime value
 
-Example query:
-
-SELECT p.product_name, SUM(o.quantity \* p.price) AS revenue FROM
-orders_clean o JOIN products_clean p ON o.product_id = p.product_id
-GROUP BY p.product_name ORDER BY revenue DESC LIMIT 10;
 
 ------------------------------------------------------------------------
 
@@ -145,5 +127,5 @@ star schema - Adding automated data validation tests
 
 ## Author
 
-Ishan Islam\
-Computer Science \| Data Analytics \| Machine Learning
+Ishan Islam
+Computer Science | Data Analytics | Machine Learning
